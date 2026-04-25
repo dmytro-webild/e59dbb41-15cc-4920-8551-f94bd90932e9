@@ -12,6 +12,7 @@ import { Libre_Baskerville } from "next/font/google";
 
 export const metadata: Metadata = { title: 'Professional Landscaping Services | Transform Your Outdoor Space', description: 'Elevate your curb appeal with expert landscaping design, lawn maintenance, and hardscaping services. Get a free quote for your dream garden today.' };
 
+
 const libreBaskerville = Libre_Baskerville({
   variable: "--font-libre-baskerville",
   subsets: ["latin"],
