@@ -124,9 +124,9 @@ export default function LandscapingPage() {
             animationType="slide-up"
             members={[
               {
-                id: "1",                name: "James Carter",                role: "Lead Designer",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-11.jpg?_wi=1",                imageAlt: "James Carter"},
+                id: "1",                name: "",                role: "",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777093812758-ahqoqz7t.jpg",                imageAlt: ""},
               {
-                id: "2",                name: "Maria Silva",                role: "Horticulturist",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-10.jpg?_wi=1",                imageAlt: "Maria Silva"},
+                id: "2",                name: "",                role: "",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777093972960-ew2qosid.jpg",                imageAlt: ""},
               {
                 id: "3",                name: "Ryan Mitchell",                role: "Project Manager",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-9.jpg?_wi=1",                imageAlt: "Ryan Mitchell"},
             ]}
