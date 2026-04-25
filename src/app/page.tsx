@@ -49,6 +49,7 @@ export default function LandscapingPage() {
             tagIcon={Leaf}
             title="Since 1984: A Legacy of Education"
             description="Founded in Narsapur by M.J. Sikile, we started with 424 students and have grown into a premier CBSE institution. We are dedicated to providing quality, modern education to our rural community."
+            background={{ variant: "plain" }}
             buttons={[{ text: "Explore Our Journey", href: "#about" }]}
             imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/hero.jpg"
             imageAlt="School establishment history"
@@ -64,7 +65,7 @@ export default function LandscapingPage() {
             description="James Carter, Lead Designer"
             subdescription="Founded in 2010"
             icon={TreePine}
-            videoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/about-video.mp4"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/about-video.mp4"
             mediaAnimation="slide-up"
             useInvertedBackground={false}
           />
@@ -196,11 +197,7 @@ export default function LandscapingPage() {
             title="Get Your Free Estimate"
             description="Tell us about your project and we'll get back to you within 24 hours."
             useInvertedBackground={false}
-            mediaAnimation="none"
             buttonText="Send Message"
-            contentClassName="!grid-cols-1 max-w-[600px] mx-auto"
-
-            mediaWrapperClassName="hidden"
             inputs={[
               { name: "name", type: "text", placeholder: "Full Name", required: true },
               { name: "email", type: "email", placeholder: "Email Address", required: true },
