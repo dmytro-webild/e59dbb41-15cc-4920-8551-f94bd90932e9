@@ -6,19 +6,21 @@ import "@/lib/gsap-setup";
 import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 import { getVisualEditScript } from "@/utils/visual-edit-script";
+import { Libre_Baskerville } from "next/font/google";
 
-const halant = Halant({
-  variable: "--font-halant",
+
+
+export const metadata: Metadata = { title: 'Professional Landscaping Services | Transform Your Outdoor Space', description: 'Elevate your curb appeal with expert landscaping design, lawn maintenance, and hardscaping services. Get a free quote for your dream garden today.' };
+
+const libreBaskerville = Libre_Baskerville({
+  variable: "--font-libre-baskerville",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "700"],
 });
-
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
 });
-
-export const metadata: Metadata = { title: 'Professional Landscaping Services | Transform Your Outdoor Space', description: 'Elevate your curb appeal with expert landscaping design, lawn maintenance, and hardscaping services. Get a free quote for your dream garden today.' };
 
 export default function RootLayout({
   children,
@@ -28,9 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body
-          className={`${halant.variable} ${inter.variable} antialiased`}
-        >
+        <body className={`${libreBaskerville.variable} ${inter.variable} antialiased`}>
           <Tag />
           {children}
           <script
