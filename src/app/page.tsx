@@ -31,7 +31,7 @@ export default function LandscapingPage() {
       <ReactLenis root>
         <div id="nav" data-section="nav">
           <NavbarStyleFullscreen
-            brandName="GreenScape"
+            brandName="MOSES JOSEPH SIKILE "
             navItems={[
               { name: "Services", id: "services" },
               { name: "About", id: "about" },
@@ -51,21 +51,21 @@ export default function LandscapingPage() {
             description="Founded in Narsapur by M.J. Sikile, we started with 424 students and have grown into a premier CBSE institution. We are dedicated to providing quality, modern education to our rural community."
             background={{ variant: "plain" }}
             buttons={[{ text: "Explore Our Journey", href: "#about" }]}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/hero.jpg"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777091336857-f2t9egwj.avif"
             imageAlt="School establishment history"
           />
         </div>
 
         <div id="about" data-section="about">
           <TestimonialAboutCard
-            tag="About GreenScape"
+            tag="MOTO : EDUCATION IN PURSIT OF EXCELLENCE"
             tagIcon={Leaf}
             tagAnimation="slide-up"
-            title="We've been transforming outdoor spaces for over 15 years — delivering designs that homeowners love and landscapes that last."
-            description="James Carter, Lead Designer"
-            subdescription="Founded in 2010"
+            title="OUR VISION :  "
+            description="UMA GRACE SIKILE , LEAD DESIGNER"
+            subdescription="Founded in 1971"
             icon={TreePine}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/about-video.mp4"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777091798986-enqio2sh.png"
             mediaAnimation="slide-up"
             useInvertedBackground={false}
           />
@@ -73,51 +73,51 @@ export default function LandscapingPage() {
 
         <div id="services" data-section="services">
           <FeatureCardNineteen
-            tag="Our Services"
+            tag=""
             tagIcon={Leaf}
-            title="What We Do"
-            description="From design to maintenance, we handle every aspect of your landscape."
+            title="QUALITY EDUCATION "
+            description=""
             buttonAnimation="slide-up"
             textboxLayout="default"
             useInvertedBackground={false}
             imageContainerClassName="!rotate-0 !aspect-square"
             features={[
               {
-                tag: "Design",                title: "Landscape Design",                subtitle: "Custom Plans",                description: "We create tailored landscape designs that complement your property's architecture and your personal style.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-2.jpg",                imageAlt: "Landscape design"},
+                tag: "WITH 200+ STAFF ",                title: "",                subtitle: "HOSTEL FOR girls & boys ",                description: "NO REGRETMENT AFTER JOINING IN OUR SCHOOL ",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777092181201-aioq0d2g.jpg",                imageAlt: "Landscape design"},
               {
-                tag: "Installation",                title: "Hardscape & Softscape",                subtitle: "Full Installation",                description: "From patios and walkways to gardens and trees, we handle the complete installation process.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-3.jpg",                imageAlt: "Hardscape installation"},
+                tag: "",                title: "OUR FOUNDER",                subtitle: "",                description: "MOSES JOSEPH SIKILE ",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777092329972-forka0gf.jpg",                imageAlt: "Hardscape installation"},
               {
-                tag: "Maintenance",                title: "Lawn & Garden Care",                subtitle: "Ongoing Service",                description: "Keep your property looking pristine year-round with our professional maintenance plans.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-4.jpg?_wi=1",                imageAlt: "Lawn maintenance"},
+                tag: "",                title: "CIRRCULAR ACTIVITIES ",                subtitle: "GROUND PROVIDANCE ",                description: "Keep your property looking pristine year-round with our professional maintenance plans.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777092741837-ydp9ho55.jpg",                imageAlt: "Lawn maintenance"},
               {
-                tag: "Irrigation",                title: "Smart Irrigation",                subtitle: "Water Management",                description: "Efficient irrigation systems that keep your landscape healthy while conserving water.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-5.jpg",                imageAlt: "Irrigation system"},
+                tag: "",                title: "",                subtitle: "HIGENIC MAINTANANCE ",                description: "PLACE FOR CYCLE PARKING AND BIKES ",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777092949894-j56utp99.jpg",                imageAlt: "Irrigation system"},
             ]}
           />
         </div>
 
         <div id="why-us" data-section="why-us">
           <TeamCardSix
-            title="Why Choose GreenScape"
-            description="What sets us apart from the rest."
+            title="WE GIVE YHE BEST EXPERIANCE IN STUDY "
+            description="No.1 school in NARSAPUR."
             textboxLayout="default"
             useInvertedBackground={false}
             gridVariant="uniform-all-items-equal"
             animationType="slide-up"
             members={[
               {
-                id: "1",                name: "Expert Craftsmanship",                role: "Decades of combined experience in landscape design and installation.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-6.jpg",                imageAlt: "Expert craftsmanship"},
+                id: "1",                name: "B-BLOCK ",                role: "",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777093151210-5adr1767.jpg",                imageAlt: "Expert craftsmanship"},
               {
-                id: "2",                name: "Eco-Friendly Approach",                role: "Sustainable practices and native plant selections that thrive naturally.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-7.jpg",                imageAlt: "Eco-friendly landscaping"},
+                id: "2",                name: "F-BLOCK ",                role: "",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777093198160-9yms5b6q.jpg",                imageAlt: "Eco-friendly landscaping"},
               {
-                id: "3",                name: "Full-Service Care",                role: "From initial design to ongoing maintenance, we handle everything.",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/landscaping/img-8.jpg",                imageAlt: "Full-service care"},
+                id: "3",                name: "A-BLOCK ",                role: "",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cpka4CCuzQnfLl084AWAssH1L0/uploaded-1777093439079-qsa5svdp.jpg",                imageAlt: "Full-service care"},
             ]}
           />
         </div>
 
         <div id="team" data-section="team">
           <TeamCardOne
-            tag="Our Team"
-            title="Meet the Experts"
-            description="The skilled professionals behind every beautiful landscape."
+            tag=""
+            title=""
+            description=""
             textboxLayout="default"
             useInvertedBackground={false}
             gridVariant="uniform-all-items-equal"
@@ -237,7 +237,7 @@ export default function LandscapingPage() {
                 ],
               },
             ]}
-            bottomLeftText="© 2026 GreenScape Landscaping"
+            bottomLeftText=""
             bottomRightText="All rights reserved"
           />
         </div>
